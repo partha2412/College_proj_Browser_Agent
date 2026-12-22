@@ -1,0 +1,36 @@
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Python / FastAPI ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.log
+*.sqlite3
+*.db
+
+# --- Node / Chrome Extension ---
+node_modules/
+dist/
+build/
+.parcel-cache/
+.vite/
+*.crx
+*.zip
+*.xpi
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
